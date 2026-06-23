@@ -1,0 +1,58 @@
+:root {
+    --color-brand: #819B57;
+    --color-brand-dark: #465929;
+    --color-primary-dark: #31261A;
+    --color-primary-light:  #FAF4EA;
+}   
+
+body{
+    color: var(--color-primary-dark);
+}
+
+ul {
+    list-style-type: none;
+}
+
+.button {
+    background-color: var(--color-brand);
+    color: var(--color-primary-light);
+    border: 2px solid var(--color-brand);
+    width: 240px;
+    height: 60px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover, .button:focus {
+    background-color: transparent;
+    color: var(--color-brand-dark);
+} 
+
+.link {
+    color: var(--color-primary-light);
+    transition: color 0.2s;
+    cursor: pointer; 
+}
+
+.link:hover {
+    color: var(--color-brand);
+}
+
+.hero-title {
+    color: var(--color-primary-light);
+}
+
+.hero-title .accent {
+    color: var(--color-brand);
+}
+
+.advatages-list {
+    background-color: var(--color-brand);
+    color: var(--color-primary-light);
+}
+
+.section-title .accent { 
+    /* color: var(--color-primary-dark); */
+    color: var(--color-brand-dark);
+}
