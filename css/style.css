@@ -1,19 +1,116 @@
+/* poppins-300 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/poppins-v24-latin-300.woff2') format('woff2'),
+        /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+        url('../fonts/poppins-v24-latin-300.ttf') format('truetype');
+    /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* poppins-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/poppins-v24-latin-regular.woff2') format('woff2'),
+        /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+        url('../fonts/poppins-v24-latin-regular.ttf') format('truetype');
+    /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* poppins-600 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/poppins-v24-latin-600.woff2') format('woff2'),
+        /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+        url('../fonts/poppins-v24-latin-600.ttf') format('truetype');
+    /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* poppins-900 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 900;
+    src: url('../fonts/poppins-v24-latin-900.woff2') format('woff2'),
+        /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+        url('../fonts/poppins-v24-latin-900.ttf') format('truetype');
+    /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
 :root {
     --color-brand: #819B57;
     --color-brand-dark: #465929;
     --color-primary-dark: #31261A;
-    --color-primary-light:  #FAF4EA;
-}   
+    --color-primary-light: #FAF4EA;
+}
 
-body{
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
     color: var(--color-primary-dark);
+    font-family: Poppins, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin-top: 0;
+}
+
+.section {
+    padding: 48px 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1288px;
+    margin: 0 auto;
+}
+
+address {
+    font-style: normal;
 }
 
 ul {
+    margin: 0;
+    padding: 0;
     list-style-type: none;
 }
 
+.visually-hidden {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
 .button {
+    padding: 16px 32px;
     background-color: var(--color-brand);
     color: var(--color-primary-light);
     border: 2px solid var(--color-brand);
@@ -22,37 +119,179 @@ ul {
     border-radius: 8px;
     cursor: pointer;
     transition: background-color 0.3s, color 0.3s;
+    font-weight: 600;
 }
 
-.button:hover, .button:focus {
+.button:hover,
+.button:focus {
     background-color: transparent;
     color: var(--color-brand-dark);
-} 
+}
 
 .link {
     color: var(--color-primary-light);
     transition: color 0.2s;
-    cursor: pointer; 
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
 }
 
 .link:hover {
     color: var(--color-brand);
 }
 
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    gap: 40px;
+}
+
+.header-menu {
+    display: flex;
+    gap: 64px;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.hero-section {
+    padding: 272px 0;
+}
+
 .hero-title {
     color: var(--color-primary-light);
+    text-align: center;
+    font-size: 128px;
+    font-weight: 900;
+    margin-bottom: 0;
 }
 
 .hero-title .accent {
     color: var(--color-brand);
+
 }
 
-.advatages-list {
+.advantages-section {
     background-color: var(--color-brand);
+    padding: 16px 0;
+}
+
+.advatages-item {
+    font-size: 20px;
+    font-weight: 300;
     color: var(--color-primary-light);
 }
 
-.section-title .accent { 
+.advatages-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.section-title {
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1.3;
+}
+
+.section-title .accent {
     /* color: var(--color-primary-dark); */
     color: var(--color-brand-dark);
+}
+
+.traditions-container {
+    display: flex;
+    justify-content:  space-between;
+    gap: 40px;
+}
+
+.traditions-content {
+    min-width: 710px;
+}
+
+.traditions-section {
+    padding-top: 96px;
+}
+
+.traditions-title {
+    margin-bottom: 42px;
+}
+
+.traditions-text .brand {
+    color: var(--color-brand);
+    font-weight: 600;
+}
+
+.traditions-text .limited {
+    max-width: 340px;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+
+
+.chefs-title {
+    margin-bottom: 80px;
+}
+
+.chef-title {
+    margin-bottom: 16px;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.format-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.formats-item {
+    flex-basis: calc((100%-40) / 3);
+}
+
+.format-card {
+    border: 1px solid lightblue;
+    border-radius: 16px;
+}
+
+.formats-title {
+    margin-bottom: 80px;
+}
+
+.format-title {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.format-text {
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.contact-title {
+    margin-bottom: 16px;
+}
+
+.address-link {
+    color: var(--color-primary-light);
+    font-size: 16px;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+.address-link.hover {
+    color: var(--color-brand);
+}
+
+.address-copyright {
+    font-size: 14px;
 }
