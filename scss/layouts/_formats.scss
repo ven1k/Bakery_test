@@ -1,0 +1,34 @@
+.formats-section {
+	&__slider {
+		display: flex;
+		gap: 32px;
+		align-items: center;
+	}
+
+	&__container {
+		overflow: hidden;
+	}
+
+	&__list {
+		margin-bottom: 32px;
+	}
+
+/* 	&__item {
+		flex-basis: calc((100% - 40px) / 3);
+	} */
+
+	&__title {
+		text-align: center;
+		margin-bottom: 80px;
+	}
+
+	&__button {
+		display: none;
+
+		@media screen and (min-width: $bp-tablet) {
+			display: flex;
+		}
+	}
+}
+
+

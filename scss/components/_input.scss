@@ -1,0 +1,36 @@
+.input {
+	position: relative;
+
+	&__label {
+		display: block;
+		top: 16px;
+		left: 42px;
+	}
+
+	&__control {
+		padding: 16px 42px;
+		width: 100%;
+		font-size: 16px;
+		line-height: 1.17;
+		border: 1px solid var(--color-secondery-dark);
+		border-radius: 8px;
+		background-color: transparent;
+
+		&:focus {
+			border-color: var(--color-brand);
+			outline: none;
+		}
+
+		&::placeholder {
+			color: var(--color-secondery-dark);
+			font-size: 16px;
+			line-height: 1.17;
+		}
+
+		&:focus::placeholder {
+			color: var(--color-primary-dark);
+		}
+	}
+}
+
+
